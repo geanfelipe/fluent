@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 35
+    "total_sessions": 36
   },
   "sessions": [
     {
@@ -1269,6 +1269,49 @@
         "talk ratio: ask the teacher to stay silent during the retelling"
       ],
       "notes": "Fifth lesson with the new teacher (58 min). Talk ratio ~32% by words, the lowest so far (lessons with this teacher: 35, 35, 37, 33, 32). The opening chat was ~11 min, mostly the teacher. The video clip failed (homework for Monday). The teacher committed to reviewing earlier material at the start of each lesson. Coach notes: 'give away my salary' was correct; 'the bridge gave way' = collapsed.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-036",
+      "date": "2026-11-30",
+      "duration_minutes": 49,
+      "skills_practiced": [
+        "speaking",
+        "listening",
+        "vocabulary"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 32,
+      "accuracy": 0.656,
+      "score_breakdown": {
+        "vocabulary": 0.714,
+        "listening": 0.5,
+        "speaking": 0.625
+      },
+      "topics_covered": [
+        "spaced review of past lessons",
+        "idioms: all my eggs in one basket, bases covered",
+        "energy vs effort",
+        "fall for / deceive",
+        "throw / through / though",
+        "TV scene (rental-car reservation): gist and humor",
+        "age-gap relationships"
+      ],
+      "breakthroughs": [
+        "Explained the TV-scene joke (taking vs holding a reservation) with past perfect: even though he had made the reservation",
+        "Self-corrected 'guarantee' -> 'make sure'",
+        "Fixed items: talk to each other, I didn't catch who this person is, bought/brought, main (no s), responded to, Why is this man walking...?",
+        "Advanced words: vibrant, taboo, coercive",
+        "Good meta-questions: Can I say 'You're being deceptive'? Does 'throw away' exist?"
+      ],
+      "focus_next_session": [
+        "make vs do (reservation, decision, effort, changes)",
+        "at the beginning / at the end",
+        "a lot of vs too much",
+        "book a trial with another teacher (talk ratio 30%)"
+      ],
+      "notes": "Sixth lesson with the new teacher (49 min, the end may be missing). Talk ratio ~30% by words, the lowest so far (35, 35, 37, 33, 32, 30). The teacher reviewed earlier material at the start (good). The learner watched the clip in advance. The coach's criterion (<45% -> try another teacher) is met.",
       "achievements_earned": [],
       "streak_day": 1
     }

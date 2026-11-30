@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27",
-    "total_patterns_tracked": 231,
+    "last_updated": "2026-11-30",
+    "total_patterns_tracked": 238,
     "language": "English"
   },
   "error_patterns": {
@@ -2142,14 +2142,14 @@
       "subcategory": "embedded_question",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-23",
-      "last_occurred": "2026-11-23",
-      "next_review": "2026-11-24",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "explain me what do you mean",
@@ -2174,9 +2174,15 @@
           "correct": "what you mean / Why is his master's occupation important?",
           "context": "teacher lesson",
           "date": "2026-11-23"
+        },
+        {
+          "incorrect": "I didn't understand what is the purpose of this conversation / ask me if do I have / what is the bridge between",
+          "correct": "what the purpose of this conversation was / ask me if I have / what connects the two parts",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
         }
       ],
-      "notes": "'what it was about' was correct"
+      "notes": "'I didn't catch who this person is' was correct"
     },
     "calque_reveal_found": {
       "category": "vocabulary",
@@ -3393,23 +3399,29 @@
       "subcategory": "intensifiers",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-26",
-      "last_occurred": "2026-10-26",
-      "next_review": "2026-10-27",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "one month is very short to learn English",
           "correct": "one month is too short to learn English",
           "context": "trial class (too + adj + to = excess)",
           "date": "2026-10-26"
+        },
+        {
+          "incorrect": "I'm putting too much effort to be fluent / go to the gym too early",
+          "correct": "I'm putting a lot of effort into becoming fluent / go to the gym so early",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
         }
       ],
-      "notes": ""
+      "notes": "too = more than you want (negative)"
     },
     "calque_searching_for_job": {
       "category": "vocabulary",
@@ -3888,14 +3900,14 @@
       "subcategory": "word_form",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-23",
-      "last_occurred": "2026-11-23",
-      "next_review": "2026-11-24",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "you don't have any fluence / a bit ashamed to speak",
@@ -3908,6 +3920,12 @@
           "correct": "My fluency is growing",
           "context": "teacher lesson",
           "date": "2026-11-23"
+        },
+        {
+          "incorrect": "my English fluence / This is a effort",
+          "correct": "fluency / an effort",
+          "context": "teacher lesson (3rd time)",
+          "date": "2026-11-30"
         }
       ],
       "notes": ""
@@ -4560,14 +4578,14 @@
       "subcategory": "time",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-04",
-      "last_occurred": "2026-11-04",
-      "next_review": "2026-11-05",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "in the end of the day, in the Sunday / in 5 October",
@@ -4586,9 +4604,15 @@
           "correct": "at the end of the day / in the afternoon",
           "context": "teacher lesson, role-play",
           "date": "2026-11-04"
+        },
+        {
+          "incorrect": "in the beginning of the story / in the end of the video",
+          "correct": "at the beginning of the story / at the end of the video",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
         }
       ],
-      "notes": "right after the teacher's model"
+      "notes": "recurring since Nov 2"
     },
     "vocab_fine_vs_bill": {
       "category": "vocabulary",
@@ -6124,20 +6148,26 @@
       "subcategory": "discussão",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-27",
-      "last_occurred": "2026-11-27",
-      "next_review": "2026-11-28",
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "once I had a little discussion... the people got angry / any discussion with your uncle about politics",
           "correct": "I once had an argument... / any arguments with your uncle",
           "context": "teacher lesson",
           "date": "2026-11-27"
+        },
+        {
+          "incorrect": "both of them discussing (the customer and the receptionist arguing)",
+          "correct": "both of them arguing",
+          "context": "teacher lesson (2nd time)",
+          "date": "2026-11-30"
         }
       ],
       "notes": "discussion = calm exchange; argument = heated disagreement"
@@ -6187,6 +6217,167 @@
         }
       ],
       "notes": ""
+    },
+    "collocation_do_vs_make": {
+      "category": "collocation",
+      "subcategory": "do vs make",
+      "description": "",
+      "severity": "critical",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "the guy did a reservation / did a surgery / did a good effort / do big changes",
+          "correct": "made a reservation / had surgery / made an effort / make big changes",
+          "context": "teacher lesson + earlier lessons",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "make = create/produce (reservation, decision, mistake, effort, change, plan); do = task/activity (work, homework, a favor)"
+    },
+    "vocab_like_the_back_of_your_hand": {
+      "category": "calque",
+      "subcategory": "idiom",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I know this city like the palm of my hand",
+          "correct": "like the back of my hand",
+          "context": "teacher review",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_fall_for": {
+      "category": "vocabulary",
+      "subcategory": "meaning",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "fall for someone's lies = you don't believe it / you fall in a scam",
+          "correct": "fall for = believe a lie / fall for a scam",
+          "context": "teacher review",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "later correct: people fall for politicians' lies"
+    },
+    "calque_what_does_it_mean": {
+      "category": "calque",
+      "subcategory": "como assim",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "How does it mean to fall for...?",
+          "correct": "What does it mean to fall for...?",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_normal_vs_usual": {
+      "category": "vocabulary",
+      "subcategory": "é normal",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "some arguments at home, but it's okay. It's usual / you listen to stories like that every time, very usually",
+          "correct": "It's normal / you hear stories like that all the time; it's very common",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "also listen -> hear"
+    },
+    "calque_set_aside": {
+      "category": "calque",
+      "subcategory": "separar",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "reserve = take some thing apart",
+          "correct": "set aside / put aside (take apart = disassemble)",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": ""
+    },
+    "grammar_irregular_plural": {
+      "category": "grammar",
+      "subcategory": "irregular plural",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-11-30",
+      "last_occurred": "2026-11-30",
+      "next_review": "2026-12-01",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "she receives a lot of women's",
+          "correct": "she has a lot of female clients / sees a lot of women",
+          "context": "teacher lesson",
+          "date": "2026-11-30"
+        }
+      ],
+      "notes": "woman/women, no 's"
     }
   }
 }
