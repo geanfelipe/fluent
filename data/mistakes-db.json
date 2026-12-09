@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-11-30",
-    "total_patterns_tracked": 238,
+    "last_updated": "2026-12-09",
+    "total_patterns_tracked": 243,
     "language": "English"
   },
   "error_patterns": {
@@ -876,21 +876,15 @@
       "subcategory": "uncountable_nouns",
       "description": "",
       "severity": "moderate",
-      "frequency": 16,
+      "frequency": 17,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-27",
-      "last_occurred": "2026-11-27",
-      "next_review": "2026-11-28",
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 16,
+      "consecutive_incorrect": 17,
       "examples": [
-        {
-          "incorrect": "some evidences / many advice / a wrong data",
-          "correct": "any evidence / much (a lot of) advice / the wrong data",
-          "context": "teacher lesson",
-          "date": "2026-11-03"
-        },
         {
           "incorrect": "six cup of wines / bottles for water",
           "correct": "six glasses of wine / bottles of water",
@@ -914,9 +908,15 @@
           "correct": "give you some feedback",
           "context": "teacher lesson",
           "date": "2026-11-27"
+        },
+        {
+          "incorrect": "some advices you just give it and let it go",
+          "correct": "some advice you just give and let go",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
         }
       ],
-      "notes": "2nd time"
+      "notes": "advice: fossil since October"
     },
     "grammar_need_to_infinitive": {
       "category": "grammar",
@@ -2408,14 +2408,14 @@
       "subcategory": "doubled_connector",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-20",
-      "last_occurred": "2026-11-20",
-      "next_review": "2026-11-21",
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "The root cause is because",
@@ -2434,6 +2434,12 @@
           "correct": "the advantage is that we now have a clear process",
           "context": "teacher lesson, role-play",
           "date": "2026-11-20"
+        },
+        {
+          "incorrect": "our argument was because you are not doing this",
+          "correct": "our argument was that you were creating a scenario that isn't the market standard",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
         }
       ],
       "notes": "3rd time since Nov 7"
@@ -2581,14 +2587,14 @@
       "subcategory": "dropped_object",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-02",
-      "last_occurred": "2026-11-02",
-      "next_review": "2026-11-03",
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "I will replicate on test / sent to the lead / hasn't read yet",
@@ -2601,6 +2607,12 @@
           "correct": "it has never supported it",
           "context": "review 2",
           "date": "2026-11-02"
+        },
+        {
+          "incorrect": "He removed entirely",
+          "correct": "He took it off completely",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
         }
       ],
       "notes": ""
@@ -3100,20 +3112,26 @@
       "subcategory": "preposition",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-24",
-      "last_occurred": "2026-10-24",
-      "next_review": "2026-10-25",
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "the company that I am working on",
           "correct": "the company I work for",
           "context": "evening free talk Oct 21",
           "date": "2026-10-24"
+        },
+        {
+          "incorrect": "I used to work with a company that sells software",
+          "correct": "I used to work for a company that sold software",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
         }
       ],
       "notes": ""
@@ -4358,14 +4376,14 @@
       "subcategory": "collocation",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-02",
-      "last_occurred": "2026-11-02",
-      "next_review": "2026-11-03",
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "even if I get some errors, I face some errors",
@@ -4378,9 +4396,15 @@
           "correct": "Everyone makes mistakes when they're learning",
           "context": "review 15",
           "date": "2026-11-02"
+        },
+        {
+          "incorrect": "the mistakes that I did",
+          "correct": "the mistakes (that) I made",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
         }
       ],
-      "notes": "cometer -> commit calque"
+      "notes": "do vs make family"
     },
     "grammar_dummy_it": {
       "category": "grammar",
@@ -5635,14 +5659,14 @@
       "subcategory": "mixed",
       "description": "",
       "severity": "minor",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-27",
-      "last_occurred": "2026-11-27",
-      "next_review": "2026-11-28",
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "read loudly / angry on someone / waiting the exact moment / explain complex ideas as a simple idea",
@@ -5661,6 +5685,12 @@
           "correct": "she came here / because of the wars / near the market / outraged about politics",
           "context": "teacher lesson",
           "date": "2026-11-27"
+        },
+        {
+          "incorrect": "explain stories is what I am to focus now / got vaccinated with yellow fever",
+          "correct": "what I want to focus on now / got vaccinated against yellow fever",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
         }
       ],
       "notes": "read aloud: regression"
@@ -6378,6 +6408,121 @@
         }
       ],
       "notes": "woman/women, no 's"
+    },
+    "grammar_compound_subject": {
+      "category": "grammar",
+      "subcategory": "X and I + plural verb",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I and the team needs to figure this out",
+          "correct": "The team and I need to figure this out",
+          "context": "teacher lesson (learner's question)",
+          "date": "2026-12-09"
+        }
+      ],
+      "notes": "compound subject = plural; put yourself last; 'me and the team' is casual speech"
+    },
+    "vocab_break_phrasals": {
+      "category": "vocabulary",
+      "subcategory": "phrasal verbs",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "break it up = end a relationship / break it down = cry / falling in tears",
+          "correct": "break up (with someone) = end a relationship · Break it up! = stop fighting · break down = cry / stop working · break something down = analyze · burst into tears",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
+        }
+      ],
+      "notes": "'let's break down the problem' was correct"
+    },
+    "vocab_sick_vs_disease": {
+      "category": "vocabulary",
+      "subcategory": "word form",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I know all these sicks / Where you sick?",
+          "correct": "I know all these diseases / Were you sick?",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
+        }
+      ],
+      "notes": "sick = adjective; illness/disease = noun"
+    },
+    "grammar_up_to_whether": {
+      "category": "grammar",
+      "subcategory": "it's up to + whether",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "it's up to this person agree your advice or not",
+          "correct": "it's up to them whether they agree with your advice",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
+        }
+      ],
+      "notes": "agree WITH"
+    },
+    "vocab_put_in_a_good_word": {
+      "category": "vocabulary",
+      "subcategory": "idiom",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-09",
+      "last_occurred": "2026-12-09",
+      "next_review": "2026-12-10",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "give him some good words to your boss",
+          "correct": "put in a good word for him with your boss",
+          "context": "teacher lesson",
+          "date": "2026-12-09"
+        }
+      ],
+      "notes": ""
     }
   }
 }

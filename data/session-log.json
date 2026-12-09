@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 36
+    "total_sessions": 37
   },
   "sessions": [
     {
@@ -1312,6 +1312,51 @@
         "book a trial with another teacher (talk ratio 30%)"
       ],
       "notes": "Sixth lesson with the new teacher (49 min, the end may be missing). Talk ratio ~30% by words, the lowest so far (35, 35, 37, 33, 32, 30). The teacher reviewed earlier material at the start (good). The learner watched the clip in advance. The coach's criterion (<45% -> try another teacher) is met.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-037",
+      "date": "2026-12-09",
+      "duration_minutes": 56,
+      "skills_practiced": [
+        "speaking",
+        "reading",
+        "grammar"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 27,
+      "accuracy": 0.667,
+      "score_breakdown": {
+        "grammar": 0.833,
+        "reading": 1.0,
+        "speaking": 0.6
+      },
+      "topics_covered": [
+        "stand-up comedy",
+        "sentence corrections from the learner's own error doc",
+        "phrasal verbs: break up / break it up / break down",
+        "running = on",
+        "fable: The North Wind and the Sun",
+        "persuasion vs force; giving advice",
+        "is manipulation always wrong?",
+        "a past job: aligning a client with the market standard"
+      ],
+      "breakthroughs": [
+        "Proposed phrasal verbs as a topic and explained the object-in-the-middle rule (figure it out)",
+        "Explained himself why 'told' takes no 'to'",
+        "Close-reading insight: the text says the sun 'began to shine', not 'shone as hard as it could'",
+        "Natural phrases: let it go, it's up to them, behind the scenes, No, I don't believe so",
+        "'argument' used in its correct sense (our argument was...)",
+        "Self-corrected listen -> hear"
+      ],
+      "focus_next_session": [
+        "advice (no -s)",
+        "The team and I need...",
+        "break up / break down / break something down",
+        "make vs do"
+      ],
+      "notes": "Lesson #7 with the same teacher after a ~10-day gap (teacher moved abroad and was sick). Talk ratio ~29% by words (35, 35, 37, 33, 32, 30, 29). The teacher built correction exercises from the learner's error doc. Coach notes: 'The team and I need...' is standard; 'the traveler got warmer' is correct and natural; 'environment' is standard IT English; 'let's break down the problem' was correct.",
       "achievements_earned": [],
       "streak_day": 1
     }
