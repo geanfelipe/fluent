@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 35
+    "total_sessions": 38
   },
   "sessions": [
     {
@@ -1269,6 +1269,136 @@
         "talk ratio: ask the teacher to stay silent during the retelling"
       ],
       "notes": "Fifth lesson with the new teacher (58 min). Talk ratio ~32% by words, the lowest so far (lessons with this teacher: 35, 35, 37, 33, 32). The opening chat was ~11 min, mostly the teacher. The video clip failed (homework for Monday). The teacher committed to reviewing earlier material at the start of each lesson. Coach notes: 'give away my salary' was correct; 'the bridge gave way' = collapsed.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-036",
+      "date": "2026-11-30",
+      "duration_minutes": 49,
+      "skills_practiced": [
+        "speaking",
+        "listening",
+        "vocabulary"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 32,
+      "accuracy": 0.656,
+      "score_breakdown": {
+        "vocabulary": 0.714,
+        "listening": 0.5,
+        "speaking": 0.625
+      },
+      "topics_covered": [
+        "spaced review of past lessons",
+        "idioms: all my eggs in one basket, bases covered",
+        "energy vs effort",
+        "fall for / deceive",
+        "throw / through / though",
+        "TV scene (rental-car reservation): gist and humor",
+        "age-gap relationships"
+      ],
+      "breakthroughs": [
+        "Explained the TV-scene joke (taking vs holding a reservation) with past perfect: even though he had made the reservation",
+        "Self-corrected 'guarantee' -> 'make sure'",
+        "Fixed items: talk to each other, I didn't catch who this person is, bought/brought, main (no s), responded to, Why is this man walking...?",
+        "Advanced words: vibrant, taboo, coercive",
+        "Good meta-questions: Can I say 'You're being deceptive'? Does 'throw away' exist?"
+      ],
+      "focus_next_session": [
+        "make vs do (reservation, decision, effort, changes)",
+        "at the beginning / at the end",
+        "a lot of vs too much",
+        "book a trial with another teacher (talk ratio 30%)"
+      ],
+      "notes": "Sixth lesson with the new teacher (49 min, the end may be missing). Talk ratio ~30% by words, the lowest so far (35, 35, 37, 33, 32, 30). The teacher reviewed earlier material at the start (good). The learner watched the clip in advance. The coach's criterion (<45% -> try another teacher) is met.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-037",
+      "date": "2026-12-09",
+      "duration_minutes": 56,
+      "skills_practiced": [
+        "speaking",
+        "reading",
+        "grammar"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 27,
+      "accuracy": 0.667,
+      "score_breakdown": {
+        "grammar": 0.833,
+        "reading": 1.0,
+        "speaking": 0.6
+      },
+      "topics_covered": [
+        "stand-up comedy",
+        "sentence corrections from the learner's own error doc",
+        "phrasal verbs: break up / break it up / break down",
+        "running = on",
+        "fable: The North Wind and the Sun",
+        "persuasion vs force; giving advice",
+        "is manipulation always wrong?",
+        "a past job: aligning a client with the market standard"
+      ],
+      "breakthroughs": [
+        "Proposed phrasal verbs as a topic and explained the object-in-the-middle rule (figure it out)",
+        "Explained himself why 'told' takes no 'to'",
+        "Close-reading insight: the text says the sun 'began to shine', not 'shone as hard as it could'",
+        "Natural phrases: let it go, it's up to them, behind the scenes, No, I don't believe so",
+        "'argument' used in its correct sense (our argument was...)",
+        "Self-corrected listen -> hear"
+      ],
+      "focus_next_session": [
+        "advice (no -s)",
+        "The team and I need...",
+        "break up / break down / break something down",
+        "make vs do"
+      ],
+      "notes": "Lesson #7 with the same teacher after a ~10-day gap (teacher moved abroad and was sick). Talk ratio ~29% by words (35, 35, 37, 33, 32, 30, 29). The teacher built correction exercises from the learner's error doc. Coach notes: 'The team and I need...' is standard; 'the traveler got warmer' is correct and natural; 'environment' is standard IT English; 'let's break down the problem' was correct.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-038",
+      "date": "2026-12-11",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "speaking",
+        "listening",
+        "vocabulary"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 20,
+      "accuracy": 0.6,
+      "score_breakdown": {
+        "listening": 0.667,
+        "vocabulary": 0.6,
+        "speaking": 0.583
+      },
+      "topics_covered": [
+        "TV scene: is eating food from the trash justified?",
+        "let me get this straight",
+        "receptacle, kitchen sink, sink/sank/sunk",
+        "have to vs want to",
+        "phrasal verbs: bring up, bring about, bring out",
+        "instigate"
+      ],
+      "breakthroughs": [
+        "Summarized the other character's view in one line: 'If it was in the trash, it was trash.'",
+        "Circumlocution when a word was missing: 'the part of the house where you wash your dishes'",
+        "Inferred 'receptacle' from context",
+        "Used 'bring about' with a real example from an article (restrictions)",
+        "Used 'bring up' spontaneously at the end of the lesson"
+      ],
+      "focus_next_session": [
+        "at the end (not in the end)",
+        "What he did was wrong (word order)",
+        "embedded questions",
+        "decision about the teacher (talk ratio 24%)"
+      ],
+      "notes": "Lesson #8 with the same teacher (35 min; the learner was late and left on time). Talk ratio ~24% by words, the lowest so far (35, 35, 37, 33, 32, 30, 29, 24). Coach notes: the past of sink is 'sank' (the teacher said 'sunk'); you 'instigate' a fight but 'provoke' a person.",
       "achievements_earned": [],
       "streak_day": 1
     }

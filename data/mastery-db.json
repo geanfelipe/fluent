@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-11",
     "language": "English"
   },
   "skills": {
@@ -12,43 +12,43 @@
     },
     "speaking": {
       "mastery_level": 2,
-      "confidence_score": 0.573,
-      "total_practice_time": 807,
-      "last_practiced": "2026-11-27",
-      "practice_count": 395,
-      "avg_accuracy": 0.573
+      "confidence_score": 0.576,
+      "total_practice_time": 869,
+      "last_practiced": "2026-12-11",
+      "practice_count": 443,
+      "avg_accuracy": 0.576
     },
     "vocabulary": {
       "mastery_level": 2,
-      "confidence_score": 0.509,
-      "total_practice_time": 189,
-      "last_practiced": "2026-11-19",
-      "practice_count": 151,
-      "avg_accuracy": 0.509
+      "confidence_score": 0.529,
+      "total_practice_time": 226,
+      "last_practiced": "2026-12-11",
+      "practice_count": 170,
+      "avg_accuracy": 0.529
     },
     "reading": {
       "mastery_level": 3,
-      "confidence_score": 0.766,
-      "total_practice_time": 82,
-      "last_practiced": "2026-11-27",
-      "practice_count": 13,
-      "avg_accuracy": 0.766
+      "confidence_score": 0.805,
+      "total_practice_time": 90,
+      "last_practiced": "2026-12-09",
+      "practice_count": 14,
+      "avg_accuracy": 0.805
     },
     "listening": {
       "mastery_level": 2,
-      "confidence_score": 0.533,
-      "total_practice_time": 60,
-      "last_practiced": "2026-11-25",
-      "practice_count": 14,
-      "avg_accuracy": 0.533
+      "confidence_score": 0.549,
+      "total_practice_time": 83,
+      "last_practiced": "2026-12-11",
+      "practice_count": 19,
+      "avg_accuracy": 0.549
     },
     "grammar": {
-      "mastery_level": 2,
-      "confidence_score": 0.64,
-      "total_practice_time": 202,
-      "last_practiced": "2026-11-27",
-      "practice_count": 159,
-      "avg_accuracy": 0.64
+      "mastery_level": 3,
+      "confidence_score": 0.652,
+      "total_practice_time": 212,
+      "last_practiced": "2026-12-09",
+      "practice_count": 165,
+      "avg_accuracy": 0.652
     },
     "pronunciation": {
       "mastery_level": 1,
