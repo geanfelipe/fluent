@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 37
+    "total_sessions": 38
   },
   "sessions": [
     {
@@ -1357,6 +1357,48 @@
         "make vs do"
       ],
       "notes": "Lesson #7 with the same teacher after a ~10-day gap (teacher moved abroad and was sick). Talk ratio ~29% by words (35, 35, 37, 33, 32, 30, 29). The teacher built correction exercises from the learner's error doc. Coach notes: 'The team and I need...' is standard; 'the traveler got warmer' is correct and natural; 'environment' is standard IT English; 'let's break down the problem' was correct.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-038",
+      "date": "2026-12-11",
+      "duration_minutes": 35,
+      "skills_practiced": [
+        "speaking",
+        "listening",
+        "vocabulary"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 20,
+      "accuracy": 0.6,
+      "score_breakdown": {
+        "listening": 0.667,
+        "vocabulary": 0.6,
+        "speaking": 0.583
+      },
+      "topics_covered": [
+        "TV scene: is eating food from the trash justified?",
+        "let me get this straight",
+        "receptacle, kitchen sink, sink/sank/sunk",
+        "have to vs want to",
+        "phrasal verbs: bring up, bring about, bring out",
+        "instigate"
+      ],
+      "breakthroughs": [
+        "Summarized the other character's view in one line: 'If it was in the trash, it was trash.'",
+        "Circumlocution when a word was missing: 'the part of the house where you wash your dishes'",
+        "Inferred 'receptacle' from context",
+        "Used 'bring about' with a real example from an article (restrictions)",
+        "Used 'bring up' spontaneously at the end of the lesson"
+      ],
+      "focus_next_session": [
+        "at the end (not in the end)",
+        "What he did was wrong (word order)",
+        "embedded questions",
+        "decision about the teacher (talk ratio 24%)"
+      ],
+      "notes": "Lesson #8 with the same teacher (35 min; the learner was late and left on time). Talk ratio ~24% by words, the lowest so far (35, 35, 37, 33, 32, 30, 29, 24). Coach notes: the past of sink is 'sank' (the teacher said 'sunk'); you 'instigate' a fight but 'provoke' a person.",
       "achievements_earned": [],
       "streak_day": 1
     }
