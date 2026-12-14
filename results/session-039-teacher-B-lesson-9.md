@@ -1,6 +1,16 @@
 # Session 039 — 2026-12-14 — Same teacher, lesson #9 (44 min): 🏁 learner presentation
 
 **The recording:** the teacher's channel is silent after ~9.5 min, so the talk ratio can't be measured. The learner spoke ~2,338 words, mostly in **a presentation he prepared himself** (~25 min), followed by Q&A.
+**Estimated talk ratio (by words; the teacher's words after 9.5 min are estimated):**
+| Phase | Learner | Teacher | Learner share |
+|---|---|---|---|
+| Small talk, 0–9.5 min (both channels recorded) | ~450 | ~715 | **~39%** |
+| Presentation, ~10–33 min | ~1,690 | ~525 (≈3.5 min of questions × 150 wpm) | **~76%** |
+| Q&A, ~33–44 min | ~200 | ~1,125 (≈7.5 min × 150 wpm) | **~15%** |
+| **Whole lesson** | **~2,340** | **~2,365 (range 1,900–2,700)** | **~50% (range 46–55%)** |
+Method: the learner's words come from the transcript. The teacher's speaking time comes from the gaps in the learner's channel, at a native rate of ~150 words per minute.
+Trend with this teacher: 35 → 35 → 37 → 33 → 32 → 30 → 29 → 24 → **~50% (estimated)**.
+
 **Key insight:** when the learner brings the content, he does most of the talking. That is the fix for the talk-ratio problem.
 
 ## The presentation: how a trading platform supports an investment bank
