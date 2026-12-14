@@ -16,10 +16,10 @@
     "occupation": "Software developer (remote, financial systems)"
   },
   "profile_created": "2026-10-05",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "current_streak_days": 1,
-  "total_sessions": 38,
-  "total_study_minutes": 1486,
+  "total_sessions": 39,
+  "total_study_minutes": 1530,
   "skills": {
     "writing": {
       "current_level": 0,
@@ -29,9 +29,9 @@
     },
     "speaking": {
       "current_level": 1,
-      "confidence": 60,
-      "last_practiced": "2026-12-11",
-      "total_practice_time": 869
+      "confidence": 61,
+      "last_practiced": "2026-12-14",
+      "total_practice_time": 913
     },
     "vocabulary": {
       "current_level": 1,
@@ -113,6 +113,12 @@
       "name": "First learner-led explanation of an abstract topic (~10 min) with a private teacher",
       "earned_date": "2026-11-23",
       "description": "First learner-led explanation of an abstract topic (~10 min) with a private teacher"
+    },
+    {
+      "id": "session_session-039_0_first_learner_led_25_minute_p",
+      "name": "First learner-led ~25-minute presentation of a complex professional topic in English",
+      "earned_date": "2026-12-14",
+      "description": "First learner-led ~25-minute presentation of a complex professional topic in English"
     }
   ],
   "preferences": {

@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 38
+    "total_sessions": 39
   },
   "sessions": [
     {
@@ -1401,6 +1401,41 @@
       "notes": "Lesson #8 with the same teacher (35 min; the learner was late and left on time). Talk ratio ~24% by words, the lowest so far (35, 35, 37, 33, 32, 30, 29, 24). Coach notes: the past of sink is 'sank' (the teacher said 'sunk'); you 'instigate' a fight but 'provoke' a person.",
       "achievements_earned": [],
       "streak_day": 1
+    },
+    {
+      "session_id": "session-039",
+      "date": "2026-12-14",
+      "duration_minutes": 44,
+      "skills_practiced": [
+        "speaking"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 25,
+      "accuracy": 0.64,
+      "score_breakdown": {
+        "speaking": 0.64
+      },
+      "topics_covered": [
+        "home repairs (faucet, powder room, wallpaper, leak)",
+        "learner presentation: how a trading platform supports an investment bank (front, middle and back office; risk appetite; trade lifecycle; settlement)"
+      ],
+      "breakthroughs": [
+        "MILESTONE: ~25-minute learner-led presentation explaining a complex domain to a non-specialist",
+        "Opened with a hook question ('Have you ever bought a stock?') and an analogy from small investors to a bank",
+        "Clear structure: concept -> roles (front/middle/back office) -> worked example -> key vocabulary -> 'Questions?'",
+        "Correct passives: 'the dollars and reais are paid', 'the accounting entries are created automatically'",
+        "Self-checks: 'Client's money or money of the client?'; 'I said calculation, not compilation'; can failure -> can fail",
+        "Circumlocution: 'this thing that brings the water' (faucet), 'a bathroom without a shower' (powder room), then reused 'powder room' at once"
+      ],
+      "focus_next_session": [
+        "at the end / in the morning / this morning",
+        "software is uncountable; securities; charts",
+        "on (tax on), on behalf of, invest in, up to",
+        "summarize (not resume)"
+      ],
+      "notes": "Lesson #9 with the same teacher (44 min). The teacher's audio channel is silent after ~9.5 min, so the talk ratio can't be measured; the learner spoke ~2,338 words, mostly a self-prepared presentation followed by Q&A. Learner-led content solves the talk-ratio problem.",
+      "achievements_earned": [],
+      "streak_day": 1
     }
   ],
   "milestones": [
@@ -1433,6 +1468,11 @@
       "date": "2026-11-23",
       "milestone": "First learner-led explanation of an abstract topic (~10 min) with a private teacher",
       "session_id": "session-033"
+    },
+    {
+      "date": "2026-12-14",
+      "milestone": "First learner-led ~25-minute presentation of a complex professional topic in English",
+      "session_id": "session-039"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-11",
-    "total_patterns_tracked": 245,
+    "last_updated": "2026-12-14",
+    "total_patterns_tracked": 251,
     "language": "English"
   },
   "error_patterns": {
@@ -1584,21 +1584,15 @@
       "subcategory": "subject_verb_agreement",
       "description": "",
       "severity": "moderate",
-      "frequency": 12,
+      "frequency": 13,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-20",
-      "last_occurred": "2026-11-20",
-      "next_review": "2026-11-21",
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 12,
+      "consecutive_incorrect": 13,
       "examples": [
-        {
-          "incorrect": "one of them agree / one have / trades that comes / the value come",
-          "correct": "one of them agrees / one has / trades that come / the value comes",
-          "context": "teacher lesson + meeting",
-          "date": "2026-11-11"
-        },
         {
           "incorrect": "the guy go to prison and spend / some countries is / the volume of crimes are / other guys says",
           "correct": "goes, spends / some countries are / the crime rate is / other people say",
@@ -1622,6 +1616,12 @@
           "correct": "decisions that depend / people need to think faster / the team spends / there was more than enough water",
           "context": "teacher lesson",
           "date": "2026-11-20"
+        },
+        {
+          "incorrect": "if rates changes / this losses goes / an accounting part that report",
+          "correct": "if rates change / these losses go / a team that reports",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
         }
       ],
       "notes": "overcorrection: -s on a plural subject"
@@ -2142,21 +2142,15 @@
       "subcategory": "embedded_question",
       "description": "",
       "severity": "moderate",
-      "frequency": 6,
+      "frequency": 7,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
-      "next_review": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 6,
+      "consecutive_incorrect": 7,
       "examples": [
-        {
-          "incorrect": "Can you explain to me what do you mean",
-          "correct": "Can you explain to me what you mean",
-          "context": "item 11",
-          "date": "2026-10-21"
-        },
         {
           "incorrect": "I don't know what is the end of the story / I don't know what is it / he saw what is this / find out what is the ID",
           "correct": "how the story ends / what it is / what those policies were / find out what the ID is",
@@ -2180,6 +2174,12 @@
           "correct": "I don't know what the word was / who his friend is",
           "context": "teacher lesson",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "the bank selects what is the range that they want / I will explain how is the usual operation",
+          "correct": "what range they want / how the operations usually work",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
         }
       ],
       "notes": "'I didn't catch who this person is' was correct"
@@ -3849,23 +3849,29 @@
       "subcategory": "false_friend",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-27",
-      "last_occurred": "2026-10-27",
-      "next_review": "2026-10-28",
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "send to you a throughly resume",
           "correct": "send you a detailed summary (résumé = CV)",
           "context": "item 17",
           "date": "2026-10-27"
+        },
+        {
+          "incorrect": "a good question to resume in a shorter sentence",
+          "correct": "a good question to sum up / summarize in a shorter sentence",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
         }
       ],
-      "notes": ""
+      "notes": "resume = start again (or CV)"
     },
     "grammar_past_tense_consistency": {
       "category": "grammar",
@@ -4608,21 +4614,15 @@
       "subcategory": "time",
       "description": "",
       "severity": "moderate",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
-      "next_review": "2026-12-12",
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "in the end of the day, in the Sunday / in 5 October",
-          "correct": "at the end of the day, on Sunday / on October 5th",
-          "context": "paid lesson #1",
-          "date": "2026-10-30"
-        },
         {
           "incorrect": "In the end of the day / or November 5",
           "correct": "At the end of the day / or on November 5th",
@@ -4646,9 +4646,15 @@
           "correct": "at the end of the video",
           "context": "teacher lesson (5th+ time)",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "in the end of the day / every day at the morning / today morning",
+          "correct": "at the end of the day / every morning (in the morning) / this morning",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
         }
       ],
-      "notes": "in the end = finally; at the end of X = the last part of X"
+      "notes": "6th+ time; now the #1 recurring slip"
     },
     "vocab_fine_vs_bill": {
       "category": "vocabulary",
@@ -5573,23 +5579,29 @@
       "subcategory": "prepositions/collocations",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-13",
-      "last_occurred": "2026-11-13",
-      "next_review": "2026-11-14",
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "kill by purpose / a fixed percentage over what you made / pay taxes over the profit / did a good efforts / this logo is very used / self-employee",
           "correct": "on purpose / a percentage of your revenue / pay tax on your profit / made a real effort / this slogan is widely used / self-employed",
           "context": "teacher lesson",
           "date": "2026-11-13"
+        },
+        {
+          "incorrect": "pay taxes over your profits / in behalf of the bank / invest on stocks / until 5 (risk level)",
+          "correct": "pay tax on your profits / on behalf of the bank / invest in stocks / up to 5",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
         }
       ],
-      "notes": ""
+      "notes": "until = time; up to = amount"
     },
     "grammar_as_as": {
       "category": "grammar",
@@ -6599,6 +6611,144 @@
         }
       ],
       "notes": "bring up and bring about used correctly"
+    },
+    "vocab_uncountable_tech": {
+      "category": "vocabulary",
+      "subcategory": "uncountable / false friends",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "they have softwares / some papers / we see the graphics",
+          "correct": "they use software / some securities / we look at the charts",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
+        }
+      ],
+      "notes": "software and code are uncountable; papel = security; gráfico = chart"
+    },
+    "vocab_account_accountant": {
+      "category": "vocabulary",
+      "subcategory": "confusable",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "making sure the money goes to the right accountants",
+          "correct": "to the right accounts",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
+        }
+      ],
+      "notes": "account = conta; accountant = contador"
+    },
+    "grammar_double_comparative": {
+      "category": "grammar",
+      "subcategory": "comparatives",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "let's go more riskier",
+          "correct": "let's take on more risk / let's be riskier",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
+        }
+      ],
+      "notes": "never 'more' + '-er'"
+    },
+    "grammar_if_so": {
+      "category": "grammar",
+      "subcategory": "connectors",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "if everything meets the requirement to invest, so they will buy",
+          "correct": "if everything meets the criteria, they buy",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
+        }
+      ],
+      "notes": "no 'so' after an if/when/once clause"
+    },
+    "grammar_require_object_to": {
+      "category": "grammar",
+      "subcategory": "require + object + to",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "The government requires to pay taxes",
+          "correct": "The government requires you to pay tax",
+          "context": "learner's presentation",
+          "date": "2026-12-14"
+        }
+      ],
+      "notes": ""
+    },
+    "calque_home_repairs": {
+      "category": "calque",
+      "subcategory": "home vocabulary",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-14",
+      "last_occurred": "2026-12-14",
+      "next_review": "2026-12-15",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "paper wall / pass glue / the box where you take a shower / make the maintenance",
+          "correct": "wallpaper / apply glue / the shower stall / do the repairs (do maintenance)",
+          "context": "small talk",
+          "date": "2026-12-14"
+        }
+      ],
+      "notes": ""
     }
   }
 }
