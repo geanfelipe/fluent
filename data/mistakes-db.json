@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14",
-    "total_patterns_tracked": 251,
+    "last_updated": "2026-12-18",
+    "total_patterns_tracked": 255,
     "language": "English"
   },
   "error_patterns": {
@@ -86,14 +86,14 @@
       "subcategory": "countable_plural",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-20",
-      "last_occurred": "2026-10-20",
-      "next_review": "2026-10-21",
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "non-technical person",
@@ -106,9 +106,15 @@
           "correct": "Non-technical people usually struggle with",
           "context": "item 13",
           "date": "2026-10-20"
+        },
+        {
+          "incorrect": "as the people get increased the knowledge / the technology brings... / people is doing more tasks",
+          "correct": "as people gain more knowledge / technology brings... / people are doing more tasks",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
         }
       ],
-      "notes": ""
+      "notes": "self-explained: some words are plural without -s"
     },
     "grammar_have_negative_do_support": {
       "category": "grammar",
@@ -278,21 +284,15 @@
       "subcategory": "preposition_plus_ing",
       "description": "",
       "severity": "minor",
-      "frequency": 11,
+      "frequency": 12,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-04",
-      "last_occurred": "2026-11-04",
-      "next_review": "2026-11-05",
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 11,
+      "consecutive_incorrect": 12,
       "examples": [
-        {
-          "incorrect": "Instead of sound like a robotic something",
-          "correct": "Instead of sounding robotic",
-          "context": "evening free talk Oct 21",
-          "date": "2026-10-24"
-        },
         {
           "incorrect": "something positive about had learning Spanish",
           "correct": "something positive about having learned Spanish",
@@ -316,6 +316,12 @@
           "correct": "is finding and fixing this bug / the plan is to fix it / wrap up this fix / until it's done",
           "context": "teacher lesson, role-play",
           "date": "2026-11-04"
+        },
+        {
+          "incorrect": "instead of I use three days to complete the task, I use only one day",
+          "correct": "instead of taking three days, I only need one",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
         }
       ],
       "notes": "also: conquered by force (no 'the')"
@@ -1950,23 +1956,29 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-20",
-      "last_occurred": "2026-10-20",
-      "next_review": "2026-10-21",
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "verify first the logs",
           "correct": "check the logs first",
           "context": "item 3",
           "date": "2026-10-20"
+        },
+        {
+          "incorrect": "explain effectively some subjects / can explain better a subject instead of experts / experts become less effectively",
+          "correct": "explain some subjects effectively / can explain a subject better than experts / experts become less effective",
+          "context": "teacher lesson, summary drill",
+          "date": "2026-12-18"
         }
       ],
-      "notes": ""
+      "notes": "verb + object + adverb; become + adjective"
     },
     "grammar_missing_small_words": {
       "category": "grammar",
@@ -3849,14 +3861,14 @@
       "subcategory": "false_friend",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-14",
-      "last_occurred": "2026-12-14",
-      "next_review": "2026-12-15",
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "send to you a throughly resume",
@@ -3869,9 +3881,15 @@
           "correct": "a good question to sum up / summarize in a shorter sentence",
           "context": "learner's presentation",
           "date": "2026-12-14"
+        },
+        {
+          "incorrect": "30 minutes just to reduce the phrase... two topics: resume and stories",
+          "correct": "30 minutes just to summarize the passage... summarizing and stories",
+          "context": "teacher lesson (feedback)",
+          "date": "2026-12-18"
         }
       ],
-      "notes": "resume = start again (or CV)"
+      "notes": "3rd time"
     },
     "grammar_past_tense_consistency": {
       "category": "grammar",
@@ -3959,20 +3977,26 @@
       "subcategory": "false_friend",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-27",
-      "last_occurred": "2026-10-27",
-      "next_review": "2026-10-28",
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "someone is requiring something",
           "correct": "someone is requesting / asking for something",
           "context": "trial class (require = exigir)",
           "date": "2026-10-27"
+        },
+        {
+          "incorrect": "the tree says to the carpenter, requiring more respect",
+          "correct": "asking for more respect",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
         }
       ],
       "notes": ""
@@ -4765,14 +4789,14 @@
       "subcategory": "auxiliary",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
-      "next_review": "2026-12-12",
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "I receive ... I'm still have other thing",
@@ -4797,6 +4821,12 @@
           "correct": "I just agree / I was just agreeing",
           "context": "teacher lesson",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "you are gradually forget how...",
+          "correct": "you gradually forget how...",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
         }
       ],
       "notes": ""
@@ -6746,6 +6776,98 @@
           "correct": "wallpaper / apply glue / the shower stall / do the repairs (do maintenance)",
           "context": "small talk",
           "date": "2026-12-14"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_expert_noun": {
+      "category": "vocabulary",
+      "subcategory": "word class",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "as you become expert in some subject / people that are very experts / the carpenter is expert in wood",
+          "correct": "as you become an expert in a subject / people who are experts (very knowledgeable) / the carpenter knows a lot about wood",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": "expert = noun (an expert); expertise; knowledgeable = adjective"
+    },
+    "calque_due_to_according_to": {
+      "category": "calque",
+      "subcategory": "segundo / devido a",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "due to this passage, people with less expertise can explain better",
+          "correct": "according to this passage, ...",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": "due to = because of"
+    },
+    "grammar_worth_ing": {
+      "category": "grammar",
+      "subcategory": "worth + -ing",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "it was worthless to cut it",
+          "correct": "it wasn't worth cutting down",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
+        }
+      ],
+      "notes": ""
+    },
+    "vocab_makes_sense_to_me": {
+      "category": "preposition",
+      "subcategory": "to me",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-18",
+      "last_occurred": "2026-12-18",
+      "next_review": "2026-12-19",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "that makes no sense for me",
+          "correct": "that makes no sense to me",
+          "context": "teacher lesson",
+          "date": "2026-12-18"
         }
       ],
       "notes": ""
