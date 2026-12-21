@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 39
+    "total_sessions": 41
   },
   "sessions": [
     {
@@ -1434,6 +1434,87 @@
         "summarize (not resume)"
       ],
       "notes": "Lesson #9 with the same teacher (44 min). The teacher's audio channel is silent after ~9.5 min, so the talk ratio can't be measured; the learner spoke ~2,338 words, mostly a self-prepared presentation followed by Q&A. Learner-led content solves the talk-ratio problem.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-040",
+      "date": "2026-12-18",
+      "duration_minutes": 47,
+      "skills_practiced": [
+        "speaking",
+        "reading"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 21,
+      "accuracy": 0.667,
+      "score_breakdown": {
+        "speaking": 0.611,
+        "reading": 1.0
+      },
+      "topics_covered": [
+        "progressive summary drill: 45 s -> 20 s -> one sentence -> headline",
+        "passage 1: experts explain worse (curse of knowledge)",
+        "passage 2: technology saves time but brings more work",
+        "story: the carpenter and the useless oak tree",
+        "is anyone useless to society?"
+      ],
+      "breakthroughs": [
+        "Progressive summary drill: the learner said it is exactly what he needs for meetings",
+        "Self-corrected 'in the end' -> 'at the end of the story' (after 6+ slips)",
+        "Connected the passage to his own work: AI makes tasks faster, so he does more tasks",
+        "Explained a grammar rule himself: some nouns are plural without -s (people)",
+        "Moral reasoning: 'Not every tree needs to be cut down'; 'Every calling has importance to society'",
+        "Gave the teacher structural feedback (two halves, two topics); the teacher agreed"
+      ],
+      "focus_next_session": [
+        "verb + object + adverb (explain it clearly)",
+        "an expert / expertise / knowledgeable",
+        "according to (not due to)",
+        "summarize (not resume)"
+      ],
+      "notes": "Lesson #10 with the same teacher (47 min). Talk ratio ~32% by words, partly because of silent reading time. New progressive summary drill (similar to 4/3/2). The learner asked for a two-part lesson structure and the teacher agreed to split at the 25-minute mark. Coach notes: the story is the 'useless tree' from Zhuangzi; passage 2 echoes Parkinson's law.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-041",
+      "date": "2026-12-21",
+      "duration_minutes": 52,
+      "skills_practiced": [
+        "speaking",
+        "reading",
+        "grammar"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 27,
+      "accuracy": 0.704,
+      "score_breakdown": {
+        "grammar": 0.75,
+        "reading": 1.0,
+        "speaking": 0.643
+      },
+      "topics_covered": [
+        "spaced review: 12 items (corrections + word distinctions)",
+        "story: Tolstoy's 'The Two Brothers'",
+        "conviction and risk vs stability",
+        "what is happiness? (Flow; living in the present)"
+      ],
+      "breakthroughs": [
+        "Teacher followed the learner's pacing request: two activities only",
+        "Retained: 'My colleague and I need...', software (no -s), on behalf of, expert vs expertise, 'on the spot' (was 'on this spot')",
+        "Explained investigate / research / assess with real work examples",
+        "Linked 'swift' to bank payment messages",
+        "Nuanced reflection: 'Sometimes you are the younger brother, sometimes the elder — it depends on the moment of your life'",
+        "Wordplay in English: 'the present is a present — a gift'"
+      ],
+      "focus_next_session": [
+        "commitments / needs / I hope so (false friends)",
+        "tell me (no 'to')",
+        "embedded questions: how the system works",
+        "listen vs hear; read aloud"
+      ],
+      "notes": "Lesson #11 with the same teacher (52 min). Talk ratio ~37% by words (up from 32%). Coach notes: 'Could you explain to me how does the system work?' is not correct (embedded = statement order); 'The more knowledgeable you become, the more aware you become...'; 'He usually works from home on Fridays' (habit); drive-drove-driven; the 'happiness cannot be pursued' idea is Viktor Frankl's (Man's Search for Meaning).",
       "achievements_earned": [],
       "streak_day": 1
     }

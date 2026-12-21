@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-21",
     "language": "English"
   },
   "skills": {
@@ -12,11 +12,11 @@
     },
     "speaking": {
       "mastery_level": 2,
-      "confidence_score": 0.578,
-      "total_practice_time": 913,
-      "last_practiced": "2026-12-14",
-      "practice_count": 468,
-      "avg_accuracy": 0.578
+      "confidence_score": 0.581,
+      "total_practice_time": 962,
+      "last_practiced": "2026-12-21",
+      "practice_count": 500,
+      "avg_accuracy": 0.581
     },
     "vocabulary": {
       "mastery_level": 2,
@@ -28,11 +28,11 @@
     },
     "reading": {
       "mastery_level": 3,
-      "confidence_score": 0.805,
-      "total_practice_time": 90,
-      "last_practiced": "2026-12-09",
-      "practice_count": 14,
-      "avg_accuracy": 0.805
+      "confidence_score": 0.854,
+      "total_practice_time": 120,
+      "last_practiced": "2026-12-21",
+      "practice_count": 18,
+      "avg_accuracy": 0.854
     },
     "listening": {
       "mastery_level": 2,
@@ -44,11 +44,11 @@
     },
     "grammar": {
       "mastery_level": 3,
-      "confidence_score": 0.652,
-      "total_practice_time": 212,
-      "last_practiced": "2026-12-09",
-      "practice_count": 165,
-      "avg_accuracy": 0.652
+      "confidence_score": 0.658,
+      "total_practice_time": 232,
+      "last_practiced": "2026-12-21",
+      "practice_count": 177,
+      "avg_accuracy": 0.658
     },
     "pronunciation": {
       "mastery_level": 1,
