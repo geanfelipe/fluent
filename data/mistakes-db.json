@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-18",
-    "total_patterns_tracked": 255,
+    "last_updated": "2026-12-21",
+    "total_patterns_tracked": 260,
     "language": "English"
   },
   "error_patterns": {
@@ -2154,21 +2154,15 @@
       "subcategory": "embedded_question",
       "description": "",
       "severity": "moderate",
-      "frequency": 7,
+      "frequency": 8,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-14",
-      "last_occurred": "2026-12-14",
-      "next_review": "2026-12-15",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 7,
+      "consecutive_incorrect": 8,
       "examples": [
-        {
-          "incorrect": "I don't know what is the end of the story / I don't know what is it / he saw what is this / find out what is the ID",
-          "correct": "how the story ends / what it is / what those policies were / find out what the ID is",
-          "context": "teacher lesson + meeting",
-          "date": "2026-11-13"
-        },
         {
           "incorrect": "I need to understand what do you mean / What is this important about his master's occupation?",
           "correct": "what you mean / Why is his master's occupation important?",
@@ -2192,9 +2186,15 @@
           "correct": "what range they want / how the operations usually work",
           "context": "learner's presentation",
           "date": "2026-12-14"
+        },
+        {
+          "incorrect": "Could you explain to me how does the system work? / I don't know what is this 'jest'",
+          "correct": "how the system works / what 'jest' means",
+          "context": "teacher review quiz",
+          "date": "2026-12-21"
         }
       ],
-      "notes": "'I didn't catch who this person is' was correct"
+      "notes": "the teacher accepted the wrong form"
     },
     "calque_reveal_found": {
       "category": "vocabulary",
@@ -4255,14 +4255,14 @@
       "subcategory": "reporting_verbs",
       "description": "",
       "severity": "moderate",
-      "frequency": 3,
+      "frequency": 4,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-23",
-      "last_occurred": "2026-11-23",
-      "next_review": "2026-11-24",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 3,
+      "consecutive_incorrect": 4,
       "examples": [
         {
           "incorrect": "They said me that maybe in the future...",
@@ -4281,23 +4281,29 @@
           "correct": "You said (that) your girlfriend... / You told me...",
           "context": "teacher lesson",
           "date": "2026-11-23"
+        },
+        {
+          "incorrect": "I think this tells to me about convictions",
+          "correct": "To me, this story is about conviction / This tells me something about conviction",
+          "context": "teacher lesson",
+          "date": "2026-12-21"
         }
       ],
-      "notes": ""
+      "notes": "he explained 'told takes no to' on Dec 9"
     },
     "grammar_negation_dropped_meaning": {
       "category": "grammar",
       "subcategory": "negation",
       "description": "",
       "severity": "critical",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-25",
-      "last_occurred": "2026-11-25",
-      "next_review": "2026-11-26",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "You even have to speak English in Orlando",
@@ -4322,6 +4328,12 @@
           "correct": "...because otherwise I can't capture everything",
           "context": "teacher lesson",
           "date": "2026-11-25"
+        },
+        {
+          "incorrect": "at the end he had anything that remained with him",
+          "correct": "in the end he had nothing left",
+          "context": "teacher lesson, 30-second summary",
+          "date": "2026-12-21"
         }
       ],
       "notes": "meaning flipped"
@@ -5719,21 +5731,15 @@
       "subcategory": "mixed",
       "description": "",
       "severity": "minor",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-11",
-      "last_occurred": "2026-12-11",
-      "next_review": "2026-12-12",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "read loudly / angry on someone / waiting the exact moment / explain complex ideas as a simple idea",
-          "correct": "read aloud / angry at someone / waiting for the moment / explain complex ideas in simple terms",
-          "context": "teacher trial",
-          "date": "2026-11-18"
-        },
         {
           "incorrect": "read loudly / in the beginning of this year / between the client with the company / respond a form / answer to some questions",
           "correct": "read aloud / at the beginning of this year / between the client and the company / respond to a form / answer some questions",
@@ -5757,6 +5763,12 @@
           "correct": "I'm not a fan of that kind of humor / sounds familiar to me",
           "context": "teacher lesson",
           "date": "2026-12-11"
+        },
+        {
+          "incorrect": "I will read loudly",
+          "correct": "I'll read it aloud / out loud",
+          "context": "teacher lesson (3rd time)",
+          "date": "2026-12-21"
         }
       ],
       "notes": "read aloud: regression"
@@ -6129,20 +6141,26 @@
       "subcategory": "listen vs hear",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-25",
-      "last_occurred": "2026-11-25",
-      "next_review": "2026-11-26",
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "explain what I have listened so far / I don't know if you are listening to this wind noise / I listen to someone saying 'though'",
           "correct": "what I've heard so far / if you can hear the wind / I hear people say 'though'",
           "context": "teacher lesson (3x)",
           "date": "2026-11-25"
+        },
+        {
+          "incorrect": "I usually listen to this sentence in Portuguese",
+          "correct": "I usually hear this saying in Portuguese",
+          "context": "teacher lesson (5th time)",
+          "date": "2026-12-21"
         }
       ],
       "notes": "listen = pay attention; hear = sound reaches you"
@@ -6868,6 +6886,121 @@
           "correct": "that makes no sense to me",
           "context": "teacher lesson",
           "date": "2026-12-18"
+        }
+      ],
+      "notes": ""
+    },
+    "false_friend_compromise_commitment": {
+      "category": "false_friend",
+      "subcategory": "compromisso / necessidade / espero que sim",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I have my compromises, my appointments / the real necessity of the client / I hope true",
+          "correct": "I have my commitments / the client's real needs / I hope so",
+          "context": "teacher lesson",
+          "date": "2026-12-21"
+        }
+      ],
+      "notes": "compromise = a middle-ground agreement"
+    },
+    "grammar_modal_dont_have_to": {
+      "category": "grammar",
+      "subcategory": "don't have to vs can't/shouldn't",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "You don't have to pursue happiness, because happiness will flee from you",
+          "correct": "You can't (shouldn't) chase happiness — it will flee from you",
+          "context": "teacher lesson (2nd time)",
+          "date": "2026-12-21"
+        }
+      ],
+      "notes": "don't have to = not necessary"
+    },
+    "vocab_watch_see_live": {
+      "category": "vocabulary",
+      "subcategory": "watch / live",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I'm seeing the football match real time... on live",
+          "correct": "I'm watching the game live",
+          "context": "teacher lesson",
+          "date": "2026-12-21"
+        }
+      ],
+      "notes": "watch a game; live /laɪv/"
+    },
+    "grammar_past_perfect_overuse": {
+      "category": "grammar",
+      "subcategory": "past perfect without a past anchor",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I had read some sentence about it",
+          "correct": "I've read / I once read something about it",
+          "context": "teacher lesson",
+          "date": "2026-12-21"
+        }
+      ],
+      "notes": "also 'Had you had dry mouth'"
+    },
+    "grammar_relative_who_plural": {
+      "category": "grammar",
+      "subcategory": "relative + agreement",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-21",
+      "last_occurred": "2026-12-21",
+      "next_review": "2026-12-22",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "two brothers that was walking / no matter what other people says",
+          "correct": "two brothers who were walking / no matter what other people say",
+          "context": "teacher lesson",
+          "date": "2026-12-21"
         }
       ],
       "notes": ""

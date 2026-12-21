@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 40
+    "total_sessions": 41
   },
   "sessions": [
     {
@@ -1474,6 +1474,47 @@
         "summarize (not resume)"
       ],
       "notes": "Lesson #10 with the same teacher (47 min). Talk ratio ~32% by words, partly because of silent reading time. New progressive summary drill (similar to 4/3/2). The learner asked for a two-part lesson structure and the teacher agreed to split at the 25-minute mark. Coach notes: the story is the 'useless tree' from Zhuangzi; passage 2 echoes Parkinson's law.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-041",
+      "date": "2026-12-21",
+      "duration_minutes": 52,
+      "skills_practiced": [
+        "speaking",
+        "reading",
+        "grammar"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 27,
+      "accuracy": 0.704,
+      "score_breakdown": {
+        "grammar": 0.75,
+        "reading": 1.0,
+        "speaking": 0.643
+      },
+      "topics_covered": [
+        "spaced review: 12 items (corrections + word distinctions)",
+        "story: Tolstoy's 'The Two Brothers'",
+        "conviction and risk vs stability",
+        "what is happiness? (Flow; living in the present)"
+      ],
+      "breakthroughs": [
+        "Teacher followed the learner's pacing request: two activities only",
+        "Retained: 'My colleague and I need...', software (no -s), on behalf of, expert vs expertise, 'on the spot' (was 'on this spot')",
+        "Explained investigate / research / assess with real work examples",
+        "Linked 'swift' to bank payment messages",
+        "Nuanced reflection: 'Sometimes you are the younger brother, sometimes the elder — it depends on the moment of your life'",
+        "Wordplay in English: 'the present is a present — a gift'"
+      ],
+      "focus_next_session": [
+        "commitments / needs / I hope so (false friends)",
+        "tell me (no 'to')",
+        "embedded questions: how the system works",
+        "listen vs hear; read aloud"
+      ],
+      "notes": "Lesson #11 with the same teacher (52 min). Talk ratio ~37% by words (up from 32%). Coach notes: 'Could you explain to me how does the system work?' is not correct (embedded = statement order); 'The more knowledgeable you become, the more aware you become...'; 'He usually works from home on Fridays' (habit); drive-drove-driven; the 'happiness cannot be pursued' idea is Viktor Frankl's (Man's Search for Meaning).",
       "achievements_earned": [],
       "streak_day": 1
     }
