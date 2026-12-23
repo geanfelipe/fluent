@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 41
+    "total_sessions": 42
   },
   "sessions": [
     {
@@ -1515,6 +1515,45 @@
         "listen vs hear; read aloud"
       ],
       "notes": "Lesson #11 with the same teacher (52 min). Talk ratio ~37% by words (up from 32%). Coach notes: 'Could you explain to me how does the system work?' is not correct (embedded = statement order); 'The more knowledgeable you become, the more aware you become...'; 'He usually works from home on Fridays' (habit); drive-drove-driven; the 'happiness cannot be pursued' idea is Viktor Frankl's (Man's Search for Meaning).",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-042",
+      "date": "2026-12-23",
+      "duration_minutes": 43,
+      "skills_practiced": [
+        "speaking",
+        "listening"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 20,
+      "accuracy": 0.6,
+      "score_breakdown": {
+        "listening": 0.5,
+        "speaking": 0.611
+      },
+      "topics_covered": [
+        "TV scene (the pen): politeness conventions",
+        "a show the learner is watching: plot summary",
+        "films and translated titles",
+        "honesty vs politeness, at work and with friends",
+        "upside down, lean on, keep afloat, bat an eye"
+      ],
+      "breakthroughs": [
+        "Gave an honest critique of the material and explained why it didn't land",
+        "Brought his own content: summarized a show's plot (career -> divorce -> fired -> money trouble -> burglaries)",
+        "Comprehension check: 'So Jack didn't want to give him the pen, but to be polite... Is that correct?'",
+        "Self-critical reflection: 'I was a bit rude... not less direct, but choose the right words'",
+        "Cultural comparison (gift-giving, tipping)"
+      ],
+      "focus_next_session": [
+        "break into / get into trouble / theft vs thief",
+        "successful / success / succeed",
+        "should have + participle (regrets)",
+        "bring one topic per lesson (the learner talks more when he brings content)"
+      ],
+      "notes": "Lesson #12 with the same teacher (43 min, may be cut at the end). Talk ratio ~21% by words (the learner's channel is quiet in parts, so this underestimates him). Coach notes: 'He's very successful in his career' is natural (the teacher called it awkward); robbery = force against a person, burglary = entering a building to steal, theft = general.",
       "achievements_earned": [],
       "streak_day": 1
     }

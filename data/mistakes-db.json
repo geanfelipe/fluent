@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-21",
-    "total_patterns_tracked": 260,
+    "last_updated": "2026-12-23",
+    "total_patterns_tracked": 263,
     "language": "English"
   },
   "error_patterns": {
@@ -1781,21 +1781,15 @@
       "subcategory": "verb_pattern",
       "description": "",
       "severity": "critical",
-      "frequency": 5,
+      "frequency": 6,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-06",
-      "last_occurred": "2026-11-06",
-      "next_review": "2026-11-07",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 5,
+      "consecutive_incorrect": 6,
       "examples": [
-        {
-          "incorrect": "Could you explain me again the refactoring plan?",
-          "correct": "Could you explain the refactoring plan to me again?",
-          "context": "real meeting error, recurs",
-          "date": "2026-10-19"
-        },
         {
           "incorrect": "Can you explain me what do you mean by clean up",
           "correct": "Can you explain to me what you mean by cleaning up...?",
@@ -1819,9 +1813,15 @@
           "correct": "explain it to me / explain it to me again / I explained it to her",
           "context": "teacher lesson",
           "date": "2026-11-06"
+        },
+        {
+          "incorrect": "Jack explained to him the pen",
+          "correct": "Jack explained the pen to him",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
         }
       ],
-      "notes": "self-corrected once; 4th lesson in a row"
+      "notes": "explain + thing + to + person"
     },
     "grammar_question_inversion": {
       "category": "grammar",
@@ -2154,21 +2154,15 @@
       "subcategory": "embedded_question",
       "description": "",
       "severity": "moderate",
-      "frequency": 8,
+      "frequency": 9,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-21",
-      "last_occurred": "2026-12-21",
-      "next_review": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 8,
+      "consecutive_incorrect": 9,
       "examples": [
-        {
-          "incorrect": "I need to understand what do you mean / What is this important about his master's occupation?",
-          "correct": "what you mean / Why is his master's occupation important?",
-          "context": "teacher lesson",
-          "date": "2026-11-23"
-        },
         {
           "incorrect": "I didn't understand what is the purpose of this conversation / ask me if do I have / what is the bridge between",
           "correct": "what the purpose of this conversation was / ask me if I have / what connects the two parts",
@@ -2192,6 +2186,12 @@
           "correct": "how the system works / what 'jest' means",
           "context": "teacher review quiz",
           "date": "2026-12-21"
+        },
+        {
+          "incorrect": "I don't know what is the name of this show in English",
+          "correct": "I don't know what the show is called in English",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
         }
       ],
       "notes": "the teacher accepted the wrong form"
@@ -3896,20 +3896,26 @@
       "subcategory": "tense",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-10-27",
-      "last_occurred": "2026-10-27",
-      "next_review": "2026-10-28",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "I already knew English but I don't know my level at that moment / Once I heard... it seems very strange",
           "correct": "...but I didn't know my level at that time / Once I heard... it seemed very strange",
           "context": "trial class",
           "date": "2026-10-27"
+        },
+        {
+          "incorrect": "Yes, I watch it / yesterday I fall asleep watching movie / it doesn't belongs to him",
+          "correct": "Yes, I watched it / yesterday I fell asleep watching a movie / it didn't belong to him",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
         }
       ],
       "notes": ""
@@ -4255,14 +4261,14 @@
       "subcategory": "reporting_verbs",
       "description": "",
       "severity": "moderate",
-      "frequency": 4,
+      "frequency": 5,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-21",
-      "last_occurred": "2026-12-21",
-      "next_review": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 4,
+      "consecutive_incorrect": 5,
       "examples": [
         {
           "incorrect": "They said me that maybe in the future...",
@@ -4287,6 +4293,12 @@
           "correct": "To me, this story is about conviction / This tells me something about conviction",
           "context": "teacher lesson",
           "date": "2026-12-21"
+        },
+        {
+          "incorrect": "in your message you told something about...",
+          "correct": "in your message you said / mentioned something about...",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
         }
       ],
       "notes": "he explained 'told takes no to' on Dec 9"
@@ -6268,14 +6280,14 @@
       "subcategory": "discussão",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-30",
-      "last_occurred": "2026-11-30",
-      "next_review": "2026-12-01",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "once I had a little discussion... the people got angry / any discussion with your uncle about politics",
@@ -6288,6 +6300,12 @@
           "correct": "both of them arguing",
           "context": "teacher lesson (2nd time)",
           "date": "2026-11-30"
+        },
+        {
+          "incorrect": "I told him he wasn't being respectful, and we discussed a little bit",
+          "correct": "...and we argued a little",
+          "context": "teacher lesson (3rd time)",
+          "date": "2026-12-23"
         }
       ],
       "notes": "discussion = calm exchange; argument = heated disagreement"
@@ -6297,23 +6315,29 @@
       "subcategory": "connectors",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-27",
-      "last_occurred": "2026-11-27",
-      "next_review": "2026-11-28",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "So, but although I really know this is very clear, but...",
           "correct": "Although it isn't very clear, I could move forward... (although OR but, never both)",
           "context": "teacher lesson",
           "date": "2026-11-27"
+        },
+        {
+          "incorrect": "even though I was telling the truth, but I needed to be more polite",
+          "correct": "even though I was telling the truth, I should have been more polite",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
         }
       ],
-      "notes": "PT 'embora... mas'"
+      "notes": "even though OR but, never both"
     },
     "calque_along_the_way": {
       "category": "calque",
@@ -6527,20 +6551,26 @@
       "subcategory": "phrasal verbs",
       "description": "",
       "severity": "moderate",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-09",
-      "last_occurred": "2026-12-09",
-      "next_review": "2026-12-10",
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "break it up = end a relationship / break it down = cry / falling in tears",
           "correct": "break up (with someone) = end a relationship · Break it up! = stop fighting · break down = cry / stop working · break something down = analyze · burst into tears",
           "context": "teacher lesson",
           "date": "2026-12-09"
+        },
+        {
+          "incorrect": "he just broke with his wife",
+          "correct": "he and his wife split up / got divorced / he broke up with...",
+          "context": "teacher lesson (taught Dec 9)",
+          "date": "2026-12-23"
         }
       ],
       "notes": "'let's break down the problem' was correct"
@@ -7004,6 +7034,75 @@
         }
       ],
       "notes": ""
+    },
+    "calque_crime_vocab": {
+      "category": "calque",
+      "subcategory": "invadir / entrar em / roubos",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "he decided to invade the house to rob / he started to enter in finance trouble / these thieves were enough to keep him afloat",
+          "correct": "he started breaking into houses / he got into financial trouble / the burglaries (thefts) were enough to keep him afloat",
+          "context": "teacher lesson, show summary",
+          "date": "2026-12-23"
+        }
+      ],
+      "notes": "thief = person; theft/burglary = act; robbery = with force against a person"
+    },
+    "vocab_success_word_forms": {
+      "category": "vocabulary",
+      "subcategory": "word forms",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "he's very succeed in his career",
+          "correct": "he's very successful in his career / he has a very successful career",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
+        }
+      ],
+      "notes": "succeed (verb) · success (noun) · successful (adjective)"
+    },
+    "grammar_should_have_pp": {
+      "category": "grammar",
+      "subcategory": "regret: should have + participle",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-23",
+      "last_occurred": "2026-12-23",
+      "next_review": "2026-12-24",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "I was a bit rude with him... I needed to be more polite / if I needed to tell him nowadays, I would tell him different",
+          "correct": "I was a bit rude to him... I should have been more polite / if I had to tell him today, I'd say it differently",
+          "context": "teacher lesson",
+          "date": "2026-12-23"
+        }
+      ],
+      "notes": "also rude to; differently (adverb)"
     }
   }
 }
