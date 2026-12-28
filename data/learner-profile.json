@@ -16,10 +16,10 @@
     "occupation": "Software developer (remote, financial systems)"
   },
   "profile_created": "2026-10-05",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-28",
   "current_streak_days": 1,
-  "total_sessions": 42,
-  "total_study_minutes": 1672,
+  "total_sessions": 43,
+  "total_study_minutes": 1722,
   "skills": {
     "writing": {
       "current_level": 0,
@@ -29,9 +29,9 @@
     },
     "speaking": {
       "current_level": 1,
-      "confidence": 62,
-      "last_practiced": "2026-12-23",
-      "total_practice_time": 997
+      "confidence": 64,
+      "last_practiced": "2026-12-28",
+      "total_practice_time": 1014
     },
     "vocabulary": {
       "current_level": 1,
@@ -41,9 +41,9 @@
     },
     "reading": {
       "current_level": 1,
-      "confidence": 88,
-      "last_practiced": "2026-12-21",
-      "total_practice_time": 120
+      "confidence": 77,
+      "last_practiced": "2026-12-28",
+      "total_practice_time": 132
     },
     "listening": {
       "current_level": 1,
@@ -54,8 +54,8 @@
     "grammar": {
       "current_level": 1,
       "confidence": 81,
-      "last_practiced": "2026-12-21",
-      "total_practice_time": 232
+      "last_practiced": "2026-12-28",
+      "total_practice_time": 253
     },
     "pronunciation": {
       "current_level": 1,

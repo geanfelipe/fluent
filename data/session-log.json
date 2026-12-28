@@ -2,7 +2,7 @@
   "metadata": {
     "language": "English",
     "learner_name": "Gean",
-    "total_sessions": 42
+    "total_sessions": 43
   },
   "sessions": [
     {
@@ -1554,6 +1554,48 @@
         "bring one topic per lesson (the learner talks more when he brings content)"
       ],
       "notes": "Lesson #12 with the same teacher (43 min, may be cut at the end). Talk ratio ~21% by words (the learner's channel is quiet in parts, so this underestimates him). Coach notes: 'He's very successful in his career' is natural (the teacher called it awkward); robbery = force against a person, burglary = entering a building to steal, theft = general.",
+      "achievements_earned": [],
+      "streak_day": 1
+    },
+    {
+      "session_id": "session-043",
+      "date": "2026-12-28",
+      "duration_minutes": 50,
+      "skills_practiced": [
+        "grammar",
+        "reading",
+        "speaking"
+      ],
+      "command_used": "private-teacher-lesson",
+      "exercises_completed": 29,
+      "accuracy": 0.759,
+      "score_breakdown": {
+        "grammar": 0.824,
+        "reading": 0.5,
+        "speaking": 0.7
+      },
+      "topics_covered": [
+        "review quiz: 17 items",
+        "summary drill: Goodhart's law (metrics vs real goals)",
+        "summary drill: Nozick's experience machine",
+        "on vs in; go to jail",
+        "pull the rug out from under someone"
+      ],
+      "breakthroughs": [
+        "Review quiz ~14/17: embedded questions right in two items ('why this happens', 'what the most important problem is')",
+        "advice, software, experts, on behalf of, the compound subject: all right",
+        "Summary of Goodhart's law with his own example (closing easy tickets to hit the target) and the word 'benchmark' linked to investments",
+        "Found 'counterproductive' himself",
+        "Analogy for the experience machine: 'It's like playing The Sims'",
+        "Honest: 'I didn't understand this last paragraph'"
+      ],
+      "focus_next_session": [
+        "the + comparative + subject + verb",
+        "wedding vs marriage; in + city",
+        "paraphrase from ideas, not in the text's order",
+        "listen vs hear"
+      ],
+      "notes": "Lesson #13 with the same teacher (50 min, may be cut at the end). Talk ratio ~24% by words. The teacher's advice: retell the idea in your own order, not the text's. Coach notes: 'some researchers say' is correct (researchers = people), and the teacher changed it to 'some research'; 'go to jail' vs 'go to the aquarium' = institution used for its purpose takes no article.",
       "achievements_earned": [],
       "streak_day": 1
     }

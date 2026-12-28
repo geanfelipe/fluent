@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "last_updated": "2026-12-23",
-    "total_patterns_tracked": 263,
+    "last_updated": "2026-12-28",
+    "total_patterns_tracked": 266,
     "language": "English"
   },
   "error_patterns": {
@@ -1956,14 +1956,14 @@
       "subcategory": "word_order",
       "description": "",
       "severity": "minor",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-18",
-      "last_occurred": "2026-12-18",
-      "next_review": "2026-12-19",
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "verify first the logs",
@@ -1976,6 +1976,12 @@
           "correct": "explain some subjects effectively / can explain a subject better than experts / experts become less effective",
           "context": "teacher lesson, summary drill",
           "date": "2026-12-18"
+        },
+        {
+          "incorrect": "can be also counterproductive / All companies needs to measure",
+          "correct": "can also be counterproductive / All companies need to measure",
+          "context": "teacher lesson, summary drill",
+          "date": "2026-12-28"
         }
       ],
       "notes": "verb + object + adverb; become + adjective"
@@ -3429,14 +3435,14 @@
       "subcategory": "intensifiers",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-11-30",
-      "last_occurred": "2026-11-30",
-      "next_review": "2026-12-01",
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "one month is very short to learn English",
@@ -3449,9 +3455,15 @@
           "correct": "I'm putting a lot of effort into becoming fluent / go to the gym so early",
           "context": "teacher lesson",
           "date": "2026-11-30"
+        },
+        {
+          "incorrect": "considerable experience = too much experience",
+          "correct": "a lot of / a significant amount of experience",
+          "context": "teacher review quiz",
+          "date": "2026-12-28"
         }
       ],
-      "notes": "too = more than you want (negative)"
+      "notes": "too much = more than you should have"
     },
     "calque_searching_for_job": {
       "category": "vocabulary",
@@ -6153,14 +6165,14 @@
       "subcategory": "listen vs hear",
       "description": "",
       "severity": "moderate",
-      "frequency": 2,
+      "frequency": 3,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-21",
-      "last_occurred": "2026-12-21",
-      "next_review": "2026-12-22",
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 2,
+      "consecutive_incorrect": 3,
       "examples": [
         {
           "incorrect": "explain what I have listened so far / I don't know if you are listening to this wind noise / I listen to someone saying 'though'",
@@ -6173,6 +6185,12 @@
           "correct": "I usually hear this saying in Portuguese",
           "context": "teacher lesson (5th time)",
           "date": "2026-12-21"
+        },
+        {
+          "incorrect": "'neither' — I listen to it, but I don't use it",
+          "correct": "I hear it, but I don't use it",
+          "context": "teacher lesson (6th time)",
+          "date": "2026-12-28"
         }
       ],
       "notes": "listen = pay attention; hear = sound reaches you"
@@ -6879,23 +6897,29 @@
       "subcategory": "worth + -ing",
       "description": "",
       "severity": "minor",
-      "frequency": 1,
+      "frequency": 2,
       "mastery_level": 0,
       "difficulty_score": 0.5,
-      "last_seen": "2026-12-18",
-      "last_occurred": "2026-12-18",
-      "next_review": "2026-12-19",
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
       "consecutive_correct": 0,
-      "consecutive_incorrect": 1,
+      "consecutive_incorrect": 2,
       "examples": [
         {
           "incorrect": "it was worthless to cut it",
           "correct": "it wasn't worth cutting down",
           "context": "teacher lesson",
           "date": "2026-12-18"
+        },
+        {
+          "incorrect": "it doesn't worth to...",
+          "correct": "it isn't worth it / it isn't worth doing",
+          "context": "teacher review quiz",
+          "date": "2026-12-28"
         }
       ],
-      "notes": ""
+      "notes": "worth is not a verb"
     },
     "vocab_makes_sense_to_me": {
       "category": "preposition",
@@ -7103,6 +7127,75 @@
         }
       ],
       "notes": "also rude to; differently (adverb)"
+    },
+    "grammar_the_more_the_harder": {
+      "category": "grammar",
+      "subcategory": "the + comparative + subject + verb",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "The more responsibilities you have, the harder becomes your job",
+          "correct": "The more responsibilities you have, the harder your job becomes",
+          "context": "teacher review quiz (2nd time)",
+          "date": "2026-12-28"
+        }
+      ],
+      "notes": "also Dec 21: 'the more you become knowledgeable'"
+    },
+    "vocab_wedding_marriage": {
+      "category": "vocabulary",
+      "subcategory": "wedding vs marriage",
+      "description": "",
+      "severity": "moderate",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "her grandson married on Saturday on Boston; she flew to be present in the marriage",
+          "correct": "her grandson got married in Boston on Saturday; she flew there for the wedding",
+          "context": "small talk",
+          "date": "2026-12-28"
+        }
+      ],
+      "notes": "wedding = the event; marriage = the relationship; in + city"
+    },
+    "grammar_go_to_jail": {
+      "category": "grammar",
+      "subcategory": "articles with institutions",
+      "description": "",
+      "severity": "minor",
+      "frequency": 1,
+      "mastery_level": 0,
+      "difficulty_score": 0.5,
+      "last_seen": "2026-12-28",
+      "last_occurred": "2026-12-28",
+      "next_review": "2026-12-29",
+      "consecutive_correct": 0,
+      "consecutive_incorrect": 1,
+      "examples": [
+        {
+          "incorrect": "convicted means go to the jail",
+          "correct": "found guilty (then you go to jail)",
+          "context": "teacher review quiz",
+          "date": "2026-12-28"
+        }
+      ],
+      "notes": "go to jail / school / church / bed (purpose, no article)"
     }
   }
 }
